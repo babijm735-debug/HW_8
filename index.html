@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма реєстрації</title>
+</head>
+<body>
+    <form class="registration-form">
+    <div class="form-group">
+        <label for="fullname">Повне ім'я</label>
+        <input type="text" id="fullname" name="fullname">
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+    </div>
+
+    <div class="form-group">
+        <label for="password">Пароль</label>
+        <input type="password" id="password" name="password">
+    </div>
+
+    <div class="form-group">
+        <label for="password_confirm">Пароль ще раз</label>
+        <input type="password" id="password_confirm" name="password_confirm">
+    </div>
+
+    <div class="form-group">
+        <label>Стать</label>
+        <div class="radio-group">
+            <label><input type="radio" name="gender" value="male" checked> чоловіча</label>
+            <label><input type="radio" name="gender" value="female"> жіноча</label>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="age">Вік</label>
+        <input type="number" id="age" name="age">
+    </div>
+
+    <div class="form-group">
+        <label for="course">Курс</label>
+        <select id="course" name="course">
+            <option value="">-=Виберіть курс=-</option>
+            <option value="html">HTML & CSS</option>
+            <option value="js">JavaScript</option>
+        </select>
+    </div>
+
+    <div class="address-group">
+        <label for="address">Повна адреса</label>
+        <textarea id="address" name="address" placeholder="Країна, регіон, місто/селище, вулиця"></textarea>
+    </div>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="agreement" name="agreement" required>
+        <label for="agreement">Я погоджуюсь з обробкою персональних даних</label>
+    </div>
+
+    <div class="buttons">
+        <button type="reset">Очистити форму</button>
+        <button type="submit">Зареєструватися</button>
+    </div>
+</form>
+
+</body>
+</html>
